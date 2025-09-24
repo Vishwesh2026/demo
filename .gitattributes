@@ -1,0 +1,23 @@
+# Set default behavior to automatically handle text files
+* text=auto eol=lf
+
+# Explicitly declare text files to ensure they are normalized
+*.py text
+*.js text
+*.jsx text
+*.html text
+*.css text
+*.md text
+*.json text
+*.txt text
+*.gitignore text
+*.env.example text
+*.cpp text
+*.h text
+
+# Shell scripts should always have LF line endings
+*.sh text eol=lf
+*.ps1 text eol=crlf
+
+# Denote files that are truly binary and should not be modified
+# Add any other binary file extensions here if needed (e.g., images, fonts)
